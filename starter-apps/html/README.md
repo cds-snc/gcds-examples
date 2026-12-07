@@ -1,4 +1,4 @@
-[La version française suit.](#Application-de-démarrage-HTML-avec-composants-GCDS)
+[La version française suit.](#application-de-démarrage-html-avec-composants-de-système-de-design-gc)
 
 # HTML Starter App with GCDS Components
 
